@@ -9,7 +9,7 @@
     <meta name="robots" content="index, follow">
     <meta name="language" content="English">
     <meta name="revisit-after" content="30 days">
-<title>XXX</title>
+<title>MOLSON | COORS - Portfolio - Case Study - Tim (Timber) Hjellum</title>
 <!-- Favicons -->
 		<link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
 		<link
@@ -50,15 +50,231 @@
 		<link rel="manifest" href="/images/site.webmanifest" />
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,380..700;1,9..144,380..600&family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
-  
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Libre+Franklin:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .page {
+      --bg: oklch(0.15 0.025 48);
+      --bg-panel: oklch(0.205 0.03 50);
+      --bg-panel-2: oklch(0.25 0.035 54);
+      --text: oklch(0.96 0.012 75);
+      --text-dim: oklch(0.74 0.03 65);
+      --accent-deep: oklch(0.62 0.15 68);
+      --red: oklch(0.53 0.17 27);
+      --line: oklch(0.33 0.03 50);
+      font-family: 'Libre Franklin', 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      width: 100%;
+    }
+    .display {
+      font-family: 'Bebas Neue', Impact, 'Arial Narrow', sans-serif;
+      letter-spacing: 0.01em;
+      line-height: 0.95;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--text); }
+    .kicker {
+      font-family: 'Libre Franklin', sans-serif;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      font-size: 12px;
+      color: var(--accent);
+    }
+    .card {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+    }
+    .tag {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--bg-panel);
+      color: var(--text-dim);
+      white-space: nowrap;
+    }
 </style>
 </head>
 <body>
+<div class="page" style="display:flex; flex-direction:column; --accent:{{accentColor}};">
 
+  <!-- ===== TOP BAR ===== -->
+  <div style="display:flex; align-items:center; justify-content:space-between; padding:28px 64px; border-bottom:1px solid var(--line);">
+    <div class="kicker">Portfolio Case Study</div>
+    <img src="logo.png" alt="Molson Coors" style="height:26px; width:auto; opacity:0.92;">
+  </div>
 
+  <!-- ===== HERO ===== -->
+  <div style="position:relative; overflow:hidden; min-height:720px; display:flex; align-items:center; padding:96px 64px 100px;">
+    <img src="hero-taps.jpg" alt="Coors and Molson taps side by side on one brass tower" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; filter:contrast(1.04) brightness(0.86) saturate(1.05);">
+    <div style="position:absolute; inset:0; background:linear-gradient(96deg, rgba(18,12,7,0.96) 0%, rgba(18,12,7,0.90) 30%, rgba(18,12,7,0.52) 56%, rgba(18,12,7,0.14) 100%);"></div>
+    <div style="position:absolute; inset:0; background:linear-gradient(180deg, var(--bg) 0%, rgba(22,15,9,0) 18%, rgba(22,15,9,0) 78%, var(--bg) 100%);"></div>
+    <div style="position:relative; max-width:600px;">
+      <div class="kicker" style="margin-bottom:18px;">Molson Coors &middot; Intranet Redesign</div>
+      <h1 class="display" style="font-size:88px; margin:0 0 28px; color:var(--text); text-shadow:0 2px 24px rgba(12,8,4,0.55);">
+        TWO BRANDS.<br>TWO NEIGHBORS.<br><span style="color:{{accentColor}}">ONE PURPOSE.</span>
+      </h1>
+      <p style="font-size:19px; line-height:1.55; color:var(--text); max-width:500px; margin:0; text-shadow:0 1px 14px rgba(12,8,4,0.7);">
+        When Molson of Canada and Coors of the USA joined forces, two neighboring
+        brands became one company. My job was to make their shared workplace feel
+        that way too &mdash; an intranet built to help teams on both sides of the
+        border make the best memories, together.
+      </p>
+    </div>
+  </div>
 
-<script>
+  <!-- ===== THE CHALLENGE ===== -->
+  <div style="padding:64px 64px 72px; display:flex; gap:56px; flex-wrap:wrap; justify-content:center;">
+    <div style="flex:0 0 auto;">
+      <div class="kicker">The Challenge</div>
+    </div>
+    <p style="flex:1 1 640px; max-width:720px; font-size:20px; line-height:1.65; color:var(--text); margin:0; font-weight:500;">
+      Molson Coors runs on a network of SharePoint team sites &mdash; one for every
+      brand, function, and market. Post-merger, those sites still read like two
+      companies working side by side rather than one. I led the UX for a full
+      site migration: rebuilding the information architecture, navigation, and
+      interface so every team, in English and in French, could find what they
+      needed and feel like part of one Molson Coors.
+    </p>
+  </div>
 
+  <!-- ===== MY ROLE ===== -->
+  <div style="padding:72px 64px; border-top:1px solid var(--line);">
+    <div style="text-align:center; margin-bottom:36px;">
+      <div class="kicker" style="margin-bottom:14px;">My Role</div>
+      <h2 class="display" style="font-size:44px; margin:0 0 22px; color:var(--text);">DIRECTING THE MIGRATION, END TO END</h2>
+      <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-bottom:18px;">
+        <span class="tag" style="color:{{accentColor}}; border-color:{{accentColor}};">UX Designer</span>
+        <span class="tag" style="color:{{accentColor}}; border-color:{{accentColor}};">Interactive Designer (ID)</span>
+        <span class="tag" style="color:{{accentColor}}; border-color:{{accentColor}};">UI Developer</span>
+      </div>
+      <p style="max-width:620px; margin:0 auto; color:var(--text-dim); font-size:16px; line-height:1.6;">
+        From the first content audit to the final interface build, I owned the
+        pre-deployment strategy and the user-facing design that followed it.
+      </p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(4, minmax(0, 1fr)); gap:18px;">
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">01</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">Content Inventory &amp; Taxonomy</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Ran a comprehensive product and services content audit, then organized everything into a user-centric classification system.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">02</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">Sitemaps &amp; Wireframes</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Facilitated requirements-gathering sessions with stakeholders to build highly detailed navigational sitemaps and wireframes.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">03</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">End-to-End UX</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Owned the full user experience through an iterative, user-centered process &mdash; hi/lo-fidelity prototyping, use-case scenarios, and all.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">04</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">Stakeholder Partnership</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Worked directly with business stakeholders to understand their vision and design toward their expectations.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">05</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">Migration Strategy</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Led migration-strategy sessions to make sure content was organized and transitioned successfully, site by site.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">06</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">Brand &amp; Tech Liaison</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Acted as the bridge between the technology team and corporate brand identity, keeping design and build in sync.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">07</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">Localization</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Implemented localization for international users, so Canadian teams worked in English and French side by side.</div>
+      </div>
+      <div class="card" style="padding:24px;">
+        <div style="font-size:12px; font-weight:700; letter-spacing:0.08em; color:{{accentColor}}; margin-bottom:10px;">08</div>
+        <div style="font-weight:700; font-size:16px; margin-bottom:8px;">UI Development</div>
+        <div style="font-size:14px; line-height:1.55; color:var(--text-dim);">Handled all aspects of user-interface development, turning approved designs into a working SharePoint site.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== BEFORE / AFTER ===== -->
+  <div style="padding:72px 64px; border-top:1px solid var(--line); background:var(--bg-panel);">
+    <div style="text-align:center; margin-bottom:40px;">
+      <div class="kicker" style="margin-bottom:14px;">Built For Every Team, In Every Language</div>
+      <h2 class="display" style="font-size:40px; margin:0; color:var(--text);">TEAM &rarr; TEAMS | &Eacute;QUIPES</h2>
+    </div>
+    <div style="display:flex; gap:32px; align-items:flex-start; justify-content:center; flex-wrap:wrap;">
+      <div style="flex:1 1 420px; max-width:480px;">
+        <img src="before-en.jpg" alt="Site settings page, English only" style="width:100%; display:block; border-radius:4px; border:1px solid var(--line);">
+        <div style="margin-top:12px; font-size:13px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:var(--text-dim);">English-only site</div>
+      </div>
+      <div style="align-self:center; font-size:32px; color:{{accentColor}}; padding:0 4px;">&rarr;</div>
+      <div style="flex:1 1 420px; max-width:480px;">
+        <img src="after-fr.jpg" alt="Site settings page, localized to English and French" style="width:100%; display:block; border-radius:4px; border:2px solid {{accentColor}};">
+        <div style="margin-top:12px; font-size:13px; font-weight:700; letter-spacing:0.06em; text-transform:uppercase; color:{{accentColor}};">Localized EN / FR</div>
+      </div>
+    </div>
+    <p style="max-width:640px; margin:32px auto 0; text-align:center; font-size:15px; line-height:1.6; color:var(--text-dim);">
+      Headers, navigation, and taxonomy were rebuilt to carry a bilingual
+      identity &mdash; without disturbing the visual system every team already
+      knew how to use.
+    </p>
+  </div>
+
+  <!-- ===== SKILLS ===== -->
+  <div style="padding:72px 64px; border-top:1px solid var(--line); text-align:center;">
+    <div class="kicker" style="margin-bottom:14px;">Skills &amp; Technologies</div>
+    <h2 class="display" style="font-size:36px; margin:0 0 30px; color:var(--text);">THE TOOLKIT BEHIND IT</h2>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; max-width:860px; margin:0 auto;">
+      <span class="tag">Persona Process</span>
+      <span class="tag">Persona Development</span>
+      <span class="tag">Layouts &amp; Design Templates</span>
+      <span class="tag">Business Requirements</span>
+      <span class="tag">Functional Specifications</span>
+      <span class="tag">Wireframes</span>
+      <span class="tag">Storyboards</span>
+      <span class="tag">Hi / Lo-Fidelity Prototyping</span>
+      <span class="tag">Use-Case &amp; Scenarios</span>
+      <span class="tag">Sitemaps</span>
+      <span class="tag">Taxonomies</span>
+      <span class="tag">SEO</span>
+    </div>
+  </div>
+
+  <!-- ===== CLOSING BANNER ===== -->
+  <div style="position:relative; padding:96px 64px; border-top:1px solid var(--line); overflow:hidden; background:radial-gradient(ellipse 70% 120% at 50% 40%, var(--bg-panel-2) 0%, var(--bg) 72%);">
+    <div style="position:relative; text-align:center; max-width:680px; margin:0 auto;">
+      <h2 class="display" style="font-size:56px; margin:0 0 18px; color:var(--text);">TWO TAPS.<br>ONE TEAM.</h2>
+      <p style="font-size:16px; line-height:1.6; color:var(--text-dim); margin:0 0 30px;">
+        One neighbor pours the beer. The other builds the memories. The intranet
+        just had to feel like they'd always worked from the same pub.
+      </p>
+      <img src="logo.png" alt="Molson Coors" style="height:24px; width:auto; opacity:0.85;">
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <div style="padding:26px 64px; border-top:1px solid var(--line); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
+    <div style="font-size:12px; color:var(--text-dim);">Molson Coors &middot; SharePoint Intranet Migration</div>
+    <div style="font-size:12px; color:var(--text-dim);">UX Design &middot; Interactive Design &middot; UI Development</div>
+  </div>
+
+</div>
+
+<script data-dc-script data-props='{"accentColor":{"editor":"color","default":"oklch(0.80 0.15 80)","options":["oklch(0.80 0.15 80)","#d9a441","#c0392b","#e8b923"],"section":"Theme"}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      accentColor: this.props.accentColor ?? 'oklch(0.80 0.15 80)'
+    };
+  }
+}
 </script>
-	</body>
+</body>
 </html>
