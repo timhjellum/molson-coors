@@ -21,7 +21,7 @@
 }
 
 /* Set --logo-width to size the logo. The parent can shrink it further. */
-.diginext-logo {
+.molson-coors-logo {
     inline-size: min(100%, var(--logo-width, 186px));
     container-type: inline-size;
     color: #fff;
@@ -29,7 +29,7 @@
 	margin-bottom: 1.3em;
 }
 
-.diginext-logo__name {
+.molson-coors-logo__name {
     display: block;
     font-size: 27.42cqi;
     font-weight: 400;
@@ -39,7 +39,7 @@
     white-space: nowrap;
 }
 
-.diginext-logo__tagline {
+.molson-coors-logo__tagline {
     display: grid;
     place-items: center;
     min-block-size: 11.29cqi;
@@ -90,7 +90,7 @@ body {
     position: relative;
 }
 
-/* film-grain: the one decorative flourish, borrowed from DigiNext's
+/* film-grain: the one decorative flourish, borrowed from Molson Coors's
      own screening-room aesthetic */
 body::after {
     content: "";
