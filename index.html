@@ -37,6 +37,7 @@
             --accent-deep: oklch(0.62 0.15 68);
             --red: oklch(0.53 0.17 27);
             --line: oklch(0.33 0.03 50);
+            --accentColor: oklch(0.80 0.15 80); /* amber accent, used across the page */
             font-family: 'Libre Franklin', 'Segoe UI', system-ui, sans-serif;
             background: var(--bg);
             color: var(--text);
@@ -258,15 +259,6 @@
 
     </div>
 
-    <script data-dc-script data-props='{"accentColor":{"editor":"color","default":"oklch(0.80 0.15 80)","options":["oklch(0.80 0.15 80)","#d9a441","#c0392b","#e8b923"],"section":"Theme"}}'>
-        class Component extends DCLogic {
-            renderVals() {
-                return {
-                    accentColor: this.props.accentColor ?? 'oklch(0.80 0.15 80)'
-                };
-            }
-        }
-    </script>
     <script type="module" src="./script.js"></script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0PNFFVC9SB"></script>
     <script>
