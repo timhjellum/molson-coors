@@ -7,9 +7,9 @@ import "./scripts/skills.js";
 // gallery wireframes (copied to dist; see the ?wireframe rule in webpack.config.js)
 import '../molson-coors-wireframe--pub-talk-home.html?wireframe';
 
-// images
-// gallery screenshot (slot 04): add its import here, e.g.
-// import './images/your-screenshot.webp';
+// page images (copied to dist/images; index.html points at images/...)
+import './images/hero-taps.jpg';
+import './images/logo.png';
 
 // meta images
 import './images/icon.svg';
