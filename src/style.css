@@ -982,3 +982,29 @@ footer {
     .mc-lightbox,
     .mc-lightbox-dialog { transition: none; }
 }
+
+
+/* ==========================================================================
+   SKILLS — "cheers" illustration behind the tags
+   Never drawn larger than its intrinsic 384 × 215; shrinks on narrow screens.
+   ========================================================================== */
+.mc-skills {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.mc-skills::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    bottom: 0;
+    width: min(384px, 80%);       /* 384px = the image's intrinsic width: never larger */
+    aspect-ratio: 384 / 215;
+    transform: translateX(-50%);
+    background: url("./images/molson-coors__cheers--384w.png") center bottom / contain no-repeat;
+    filter: invert(1);            /* black line art → light lines on the dark page */
+    opacity: 0.2;
+    pointer-events: none;
+}
