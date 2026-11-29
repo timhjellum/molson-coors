@@ -93,25 +93,26 @@
         <!-- ===== TOP BAR ===== -->
         <div style="display:flex; align-items:center; justify-content:space-between; padding:28px 64px; border-bottom:1px solid var(--line);">
             <div class="kicker">Portfolio Case Study</div>
-            <img src="images/logo.png" alt="Molson Coors" style="height:26px; width:auto; opacity:0.92;">
         </div>
 
         <!-- ===== HERO ===== -->
-        <div style="position:relative; overflow:hidden; min-height:720px; display:flex; align-items:center; padding:96px 64px 100px;">
-            <img src="images/hero-taps.jpg" alt="Coors and Molson taps side by side on one brass tower" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center; filter:contrast(1.04) brightness(0.86) saturate(1.05);">
+        <div class="mc-hero" style="position:relative; overflow:hidden; min-height:720px; display:flex; align-items:center; padding:96px 64px 100px;">
+            <img class="mc-hero-img" src="images/hero-taps.jpg" alt="Coors and Molson taps side by side on one brass tower">
             <div style="position:absolute; inset:0; background:linear-gradient(96deg, rgba(18,12,7,0.96) 0%, rgba(18,12,7,0.90) 30%, rgba(18,12,7,0.52) 56%, rgba(18,12,7,0.14) 100%);"></div>
             <div style="position:absolute; inset:0; background:linear-gradient(180deg, var(--bg) 0%, rgba(22,15,9,0) 18%, rgba(22,15,9,0) 78%, var(--bg) 100%);"></div>
-            <div style="position:relative; max-width:600px;">
-                <div class="kicker" style="margin-bottom:18px;">Molson Coors &middot; Intranet Redesign</div>
-                <h1 class="display" style="font-size:88px; margin:0 0 28px; color:var(--text); text-shadow:0 2px 24px rgba(12,8,4,0.55);">
-                    TWO BRANDS.<br>TWO NEIGHBORS.<br><span style="color: var(--accentColor)">ONE PURPOSE.</span>
-                </h1>
-                <p style="font-size:19px; line-height:1.55; color:var(--text); max-width:500px; margin:0; text-shadow:0 1px 14px rgba(12,8,4,0.7);">
-                    When Molson of Canada and Coors of the USA joined forces, two neighboring
-                    brands became one company. My job was to make their shared workplace feel
-                    that way too &mdash; an intranet built to help teams on both sides of the
-                    border make the best memories, together.
-                </p>
+            <div class="mc-hero-inner">
+                <div class="mc-hero-copy" style="position:relative; max-width:600px;">
+                    <img class="mc-logo mc-logo--hero" src="images/molson-coors__chalk.svg" alt="Molson Coors">
+                    <h1 class="display mc-hero-title" style="margin:0 0 28px; color:var(--text); text-shadow:0 2px 24px rgba(12,8,4,0.55);">
+                        Two brands.<br>Two neighbors.<br><em>One purpose.</em>
+                    </h1>
+                    <p style="font-size:19px; line-height:1.55; color:var(--text); max-width:500px; margin:0; text-shadow:0 1px 14px rgba(12,8,4,0.7);">
+                        When Molson of Canada and Coors of the USA joined forces, two neighboring
+                        brands became one company. My job was to make their shared workplace feel
+                        that way too &mdash; an intranet built to help teams on both sides of the
+                        border make the best memories, together.
+                    </p>
+                </div>
             </div>
         </div>
 
@@ -122,19 +123,20 @@
             </div>
             <p style="flex:1 1 640px; max-width:720px; font-size:20px; line-height:1.65; color:var(--text); margin:0; font-weight:500;">
                 Molson Coors runs on a network of SharePoint team sites &mdash; one for every
-                brand, function, and market. Post-merger, those sites still read like two
-                companies working side by side rather than one. I led the UX for a full
-                site migration: rebuilding the information architecture, navigation, and
-                interface so every team, in English and in French, could find what they
-                needed and feel like part of one Molson Coors.
+                brand, function, and market. Post-merger, Molson and Coors still worked from
+                separate places, like two companies side by side rather than one. I led the
+                UX for Pub Talk, a single portal that brought both together: one information
+                architecture, one navigation, and one interface, so every team, in English
+                and in French, could find what they needed and feel like part of one
+                Molson Coors.
             </p>
         </div>
 
         <!-- ===== MY ROLE ===== -->
         <div style="padding:72px 64px; border-top:1px solid var(--line);">
-            <div style="text-align:center; margin-bottom:36px;">
+            <div class="mc-role-head" style="text-align:center; margin-bottom:36px;">
                 <div class="kicker" style="margin-bottom:14px;">My Role</div>
-                <h2 class="display" style="font-size:44px; margin:0 0 22px; color:var(--text);">DIRECTING THE MIGRATION, END TO END</h2>
+                <h2 class="display mc-role-title" style="margin:0 0 22px; color:var(--text);">BUILDING ONE PORTAL, END TO END</h2>
                 <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-bottom:18px;">
                     <span class="tag" style="color: var(--accentColor); border-color: var(--accentColor);">UX Designer</span>
                     <span class="tag" style="color: var(--accentColor); border-color: var(--accentColor);">Interactive Designer (ID)</span>
@@ -142,7 +144,7 @@
                 </div>
                 <p style="max-width:620px; margin:0 auto; color:var(--text-dim); font-size:16px; line-height:1.6;">
                     From the first content audit to the final interface build, I owned the
-                    pre-deployment strategy and the user-facing design that followed it.
+                    portal strategy and the user-facing design that followed it.
                 </p>
             </div>
 
@@ -214,7 +216,7 @@
         </div>
 
         <!-- ===== SKILLS ===== -->
-        <div class="mc-skills" style="padding:72px 64px; border-top:1px solid var(--line); text-align:center;">
+        <div style="padding:72px 64px; border-top:1px solid var(--line); text-align:center;">
             <div class="kicker" style="margin-bottom:14px;">Skills &amp; Technologies</div>
             <h2 class="display" style="font-size:36px; margin:0 0 30px; color:var(--text);">THE TOOLKIT BEHIND IT</h2>
             <div style="display:flex; gap:10px; flex-wrap:wrap; justify-content:center; max-width:860px; margin:0 auto;">
@@ -247,13 +249,13 @@
                     One neighbor pours the beer. The other builds the memories. The intranet
                     just had to feel like they'd always worked from the same pub.
                 </p>
-                <img src="images/logo.png" alt="Molson Coors" style="height:24px; width:auto; opacity:0.85;">
+                <img class="mc-logo mc-logo--banner" src="images/molson-coors__chalk.svg" alt="Molson Coors">
             </div>
         </div>
 
         <!-- ===== FOOTER ===== -->
         <div style="padding:26px 64px; border-top:1px solid var(--line); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px;">
-            <div style="font-size:12px; color:var(--text-dim);">Molson Coors &middot; SharePoint Intranet Migration</div>
+            <div style="font-size:12px; color:var(--text-dim);">Molson Coors &middot; SharePoint Intranet Portal</div>
             <div style="font-size:12px; color:var(--text-dim);">UX Design &middot; Interactive Design &middot; UI Development</div>
         </div>
 

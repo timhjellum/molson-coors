@@ -23,7 +23,7 @@
 			{
 				skillName: "Content Inventory",
 				skillDesc:
-					"Conducted comprehensive content inventories to catalog existing digital assets, assess content structure and quality, and establish a foundation for information architecture and migration."
+					"Conducted comprehensive content inventories to catalog existing digital assets, assess content structure and quality, and establish a foundation for the portal's information architecture."
 			},
 			{
 				skillName: "Taxonomy",

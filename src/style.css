@@ -985,26 +985,111 @@ footer {
 
 
 /* ==========================================================================
-   SKILLS — "cheers" illustration behind the tags
-   Never drawn larger than its intrinsic 384 × 215; shrinks on narrow screens.
+   LOGO — "MOLSON | COORS" in chalk (images/molson-coors__chalk.svg)
+   Transparent, made for the dark page. Size with --logo-w only.
    ========================================================================== */
-.mc-skills {
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
+.mc-logo {
+    --logo-w: 35ch;
+    display: inline-block;
+    width: var(--logo-w);
+    max-width: 100%;               /* never wider than the space it's in (phones) */
+    height: auto;
+    vertical-align: middle;
 }
 
-.mc-skills::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    left: 50%;
-    bottom: 0;
-    width: min(384px, 80%);       /* 384px = the image's intrinsic width: never larger */
-    aspect-ratio: 384 / 215;
-    transform: translateX(-50%);
-    background: url("./images/molson-coors__cheers--384w.png") center bottom / contain no-repeat;
-    filter: invert(1);            /* black line art → light lines on the dark page */
-    opacity: 0.2;
-    pointer-events: none;
+.mc-logo--hero {
+    --logo-w: 50ch;
+    display: block;                /* sits above the headline */
+    margin-bottom: 18px;
 }
+
+/* ==========================================================================
+   HERO LAYOUT
+   - Content sits in a 1280px column, centred.
+   - The photo (hero-taps.jpg, 1160 x 696) is never drawn larger than its
+     natural size. It hugs the right of the content column and may run 64px
+     past it (into the gutter); its edges fade into the page so there's no
+     hard rectangle on wide screens. On narrow screens it fills the hero.
+   ========================================================================== */
+.mc-hero-inner {
+    position: relative;
+    width: 100%;
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.mc-hero-img {
+    position: absolute;
+    top: 50%;
+    right: max(0px, calc((100% - 1280px) / 2 - 64px));
+    width: min(1160px, 100%);
+    height: min(696px, 100%);
+    transform: translateY(-50%);
+    object-fit: cover;
+    object-position: center;
+    filter: contrast(1.04) brightness(0.86) saturate(1.05);
+    /* soften the top and bottom edges */
+    -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+    mask-image: linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+}
+
+/* once the screen is wider than the photo, fade its left and right edges too */
+@media (min-width: 1161px) {
+    .mc-hero-img {
+        -webkit-mask-image:
+            linear-gradient(90deg, transparent 0, #000 14%, #000 88%, transparent 100%),
+            linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+        -webkit-mask-composite: source-in;
+        mask-image:
+            linear-gradient(90deg, transparent 0, #000 14%, #000 88%, transparent 100%),
+            linear-gradient(180deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+        mask-composite: intersect;
+    }
+}
+
+/* ==========================================================================
+   HERO HEADLINE — "Two brands. / Two neighbors. / One purpose." in Fraunces,
+   always on three lines, never wrapping. Sized from the column's width: the
+   longest line ("Two neighbors.") is 7.23em wide at these settings, so 13.2cqi
+   always fits with room for the italic's overhang; 72px is the design size.
+   Fraunces (opsz 9–144, italic to 600) is loaded by the Google Fonts link in index.html.
+   ========================================================================== */
+.mc-hero-copy {
+    width: 100%;
+    container-type: inline-size;
+}
+
+.mc-hero-title {
+    font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+    font-weight: 560;
+    font-size: min(72px, 13.2cqi);
+    line-height: 1.02;
+    letter-spacing: -0.015em;
+    font-variation-settings: 'opsz' 144;
+    white-space: nowrap;
+}
+
+.mc-hero-title em {
+    font-style: italic;
+    color: var(--accentColor, oklch(0.80 0.15 80));
+}
+
+/* ==========================================================================
+   MY ROLE — keep "DIRECTING THE MIGRATION, END TO END" on screen at any width.
+   It may wrap between words; the longest word ("MIGRATION,") is about 6.8em
+   wide in Fraunces bold, so 14cqi always fits it. 44px is the design size.
+   ========================================================================== */
+.mc-role-head {
+    container-type: inline-size;
+}
+
+.mc-role-title {
+    font-size: min(44px, 14cqi);
+}
+
+/* tags normally stay on one line, but may wrap rather than run off a narrow screen */
+.page .tag {
+    max-width: 100%;
+    white-space: normal;
+}
+

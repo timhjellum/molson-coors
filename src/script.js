@@ -9,7 +9,7 @@ import '../molson-coors-wireframe--pub-talk-home.html?wireframe';
 
 // page images (copied to dist/images; index.html points at images/...)
 import './images/hero-taps.jpg';
-import './images/logo.png';
+import './images/molson-coors__chalk.svg'; // logo: Molson | Coors in chalk
 
 // meta images
 import './images/icon.svg';
