@@ -173,6 +173,69 @@
             </p>
         </div>
 
+        <!-- ===== SELECTED SCREENS (wireframe gallery) ===== -->
+        <div class="mc-gal-section">
+            <div class="kicker" style="margin-bottom:14px;">Selected Screens</div>
+            <h2 class="display" style="font-size:40px; margin:0 0 12px; color:var(--text);">THE INTRANET</h2>
+            <p class="mc-gal-sub">Click a screen to enlarge.</p>
+            <div class="mc-gal-grid" id="mcGalGrid">
+
+                <!-- Four slots. Each card shows a wireframe page: data-frame opens in the lightbox,
+                     and the thumbnail is the same file with ?thumb. Cards 02–04 reuse the Pub Talk
+                     home wireframe until their own wireframes exist: swap both file names, the
+                     caption, and add the new file's ?wireframe import in src/script.js. -->
+
+                <button type="button" class="mc-gal-item" data-frame="molson-coors-wireframe--pub-talk-home.html">
+                    <span class="mc-gal-thumb"><iframe src="molson-coors-wireframe--pub-talk-home.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                    <span class="mc-gal-cap">
+                        <span class="mc-gal-cap-title">Pub Talk · Home</span>
+                        <span class="mc-gal-cap-desc">One global portal: a welcome feature and global news up top, regional news down the side, and task shortcuts by country.</span>
+                    </span>
+                </button>
+
+                <button type="button" class="mc-gal-item" data-frame="molson-coors-wireframe--pub-talk-home.html">
+                    <span class="mc-gal-thumb"><iframe src="molson-coors-wireframe--pub-talk-home.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                    <span class="mc-gal-cap">
+                        <span class="mc-gal-cap-title">Screen 02</span>
+                        <span class="mc-gal-cap-desc">Placeholder — shows the Pub Talk home wireframe until this screen is drawn.</span>
+                    </span>
+                </button>
+
+                <button type="button" class="mc-gal-item" data-frame="molson-coors-wireframe--pub-talk-home.html">
+                    <span class="mc-gal-thumb"><iframe src="molson-coors-wireframe--pub-talk-home.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                    <span class="mc-gal-cap">
+                        <span class="mc-gal-cap-title">Screen 03</span>
+                        <span class="mc-gal-cap-desc">Placeholder — shows the Pub Talk home wireframe until this screen is drawn.</span>
+                    </span>
+                </button>
+
+                <button type="button" class="mc-gal-item" data-frame="molson-coors-wireframe--pub-talk-home.html">
+                    <span class="mc-gal-thumb"><iframe src="molson-coors-wireframe--pub-talk-home.html?thumb" title="" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></span>
+                    <span class="mc-gal-cap">
+                        <span class="mc-gal-cap-title">Screen 04</span>
+                        <span class="mc-gal-cap-desc">Placeholder — shows the Pub Talk home wireframe until this screen is drawn.</span>
+                    </span>
+                </button>
+
+            </div>
+        </div>
+
+        <div class="mc-lightbox" id="mcLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="mcLightboxTitle">
+            <div class="mc-lightbox-dialog">
+                <button type="button" class="mc-lightbox-btn mc-lightbox-close" id="mcLightboxClose" aria-label="Close">&times;</button>
+                <button type="button" class="mc-lightbox-btn mc-lightbox-prev" id="mcLightboxPrev" aria-label="Previous screen">&larr;</button>
+                <button type="button" class="mc-lightbox-btn mc-lightbox-next" id="mcLightboxNext" aria-label="Next screen">&rarr;</button>
+                <div class="mc-lightbox-frame"><iframe id="mcLightboxFrame" title=""></iframe></div>
+                <div class="mc-lightbox-meta">
+                    <div>
+                        <span class="mc-gal-cap-title" id="mcLightboxTitle"></span>
+                        <span class="mc-gal-cap-desc" id="mcLightboxDesc"></span>
+                    </div>
+                    <span class="mc-lightbox-counter" id="mcLightboxCounter"></span>
+                </div>
+            </div>
+        </div>
+
         <!-- ===== SKILLS ===== -->
         <div style="padding:72px 64px; border-top:1px solid var(--line); text-align:center;">
             <div class="kicker" style="margin-bottom:14px;">Skills &amp; Technologies</div>
